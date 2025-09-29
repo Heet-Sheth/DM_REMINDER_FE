@@ -2,6 +2,77 @@
   text-align: center;
 }
 
+/* Container and Layout Styles */
+.app-container {
+  margin-top: 4rem;
+  margin-bottom: 2rem;
+}
+
+.app-title {
+  margin-bottom: 2rem;
+}
+
+.form-paper {
+  padding: 3rem;
+  border-radius: 12px !important;
+}
+
+.form-container {
+  margin-top: 1rem;
+}
+
+/* Input Field Styles with Border Radius */
+.custom-textfield .MuiOutlinedInput-root {
+  border-radius: 12px !important;
+}
+
+.custom-textfield .MuiOutlinedInput-root fieldset {
+  border-radius: 12px !important;
+}
+
+.custom-textfield .MuiOutlinedInput-root:hover fieldset {
+  border-radius: 12px !important;
+}
+
+.custom-textfield .MuiOutlinedInput-root.Mui-focused fieldset {
+  border-radius: 12px !important;
+}
+
+/* DateTimePicker Styles */
+.custom-datetime-picker .MuiOutlinedInput-root {
+  border-radius: 12px !important;
+}
+
+.custom-datetime-picker .MuiOutlinedInput-root fieldset {
+  border-radius: 12px !important;
+}
+
+.custom-datetime-picker .MuiOutlinedInput-root:hover fieldset {
+  border-radius: 12px !important;
+}
+
+.custom-datetime-picker .MuiOutlinedInput-root.Mui-focused fieldset {
+  border-radius: 12px !important;
+}
+
+/* Button Styles */
+.submit-button {
+  margin-top: 3rem !important;
+  margin-bottom: 2rem !important;
+  border-radius: 12px !important;
+  padding: 12px 24px !important;
+}
+
+/* Theme Colors */
+.primary-color {
+  color: #1976d2 !important;
+}
+
+.primary-background {
+  background-color: #1976d2 !important;
+}
+
+/* Original App.css content (keeping for compatibility) */
 .App-logo {
   height: 40vmin;
   pointer-events: none;

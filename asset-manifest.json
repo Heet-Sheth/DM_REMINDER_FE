@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/DM_REMINDER_FE/static/css/main.451fd263.css",
+    "main.js": "/DM_REMINDER_FE/static/js/main.ae5d9407.js",
+    "static/js/453.28b2f3b5.chunk.js": "/DM_REMINDER_FE/static/js/453.28b2f3b5.chunk.js",
+    "index.html": "/DM_REMINDER_FE/index.html",
+    "main.451fd263.css.map": "/DM_REMINDER_FE/static/css/main.451fd263.css.map",
+    "main.ae5d9407.js.map": "/DM_REMINDER_FE/static/js/main.ae5d9407.js.map",
+    "453.28b2f3b5.chunk.js.map": "/DM_REMINDER_FE/static/js/453.28b2f3b5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.451fd263.css",
+    "static/js/main.ae5d9407.js"
+  ]
+}
